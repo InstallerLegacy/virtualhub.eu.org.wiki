@@ -1,0 +1,1 @@
+© [Legacy Installer](https://virtualhub.eu.org) 2024
