@@ -1,1 +1,1 @@
-Welcome to the virtualhub.eu.org wiki!
+Welcome to VirtualHub Wiki! Use this wiki for anything you want, as long it is related to VirtualHub's aims.
