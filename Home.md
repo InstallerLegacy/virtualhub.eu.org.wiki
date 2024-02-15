@@ -1,1 +1,1 @@
-Welcome to VirtualHub Wiki! Use this wiki for anything you want, as long it is related to VirtualHub's aims.
+VirtualHub Wiki has move to [Notion](https://pulkitkrishna.notion.site/pulkitkrishna/VirtualHub-Notes-3e68fcc6da4348d29d87e2af1fa2a7a6).
